@@ -1,1 +1,14 @@
 personal log
+
+
+
+# Week 2
+* In second week, we agreed to commit to an online gas station system that will keep track of all economic activities that happen within this type of business. 
+* I opened my personal GitHub account and connected to my other team members through our common repository.
+* After getting to know a little more about GitHub, we divided the work between our team.
+* I got to be the analyst meaning to provide critical data support to the team, including budget tracking and financial forecasting, project evaluation and monitoring  and performing any data analysis relevant to project tasks.
+
+# Week 1
+* During the first week we had a meeting through social media apps and started discussing different project ideas.
+* Some of the first suggestions were divergent, we thought of applying our ideas on different types of businesses.
+* Taking certain circumstances in consideration, we tried to find a business type that would be easy to get in contact with or get information from.
