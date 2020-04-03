@@ -7,4 +7,4 @@
 * During the first week we decided to brainstorm different ideas related to software engineering, which would help in solving existing problems in different businesses in Albania. 
 * After some research I gave my idea which was gas station management system
 * We created a WhatsApp group chat dedicated to the project which will serve as our meeting place during the current situation
-* I choose the role of the researcher 
+* I chose the role of the researcher 
