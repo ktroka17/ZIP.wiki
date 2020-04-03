@@ -1,4 +1,3 @@
-personal log
 
 
 
