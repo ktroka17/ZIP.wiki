@@ -1,0 +1,1 @@
+I opened my github account. Searched information about the business ideas that I shared with my team. We chose the Online Gas Station System. We discussed about the technology that we will use and gave some suggestions like php. 
