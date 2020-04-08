@@ -1,3 +1,9 @@
+## Week 3
+* During this week I looked upon technologies to be used for the development of the project and their pros and cons
+* For the back-end I came upon different frameworks such as Symfony, Laravel and CakePHP but, because we are not experienced with such frameworks we decided that it was better to not use them 
+* We agreed on using HTML, CSS, Bootstrap, JavaScript for the front-end and PHP for the back-end because we are positive that with PHP we will be able to provide a better product
+     
+
 ## Week 2 
 * I furthered my research regarding the topic that I proposed during the first week
 * We decided on the topic which is an online gas station system
