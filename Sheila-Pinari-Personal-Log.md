@@ -1,15 +1,15 @@
-## Week 3
+# Week 3
 * During this week I looked upon technologies to be used for the development of the project and their pros and cons
 * For the back-end I came upon different frameworks such as Symfony, Laravel and CakePHP but, because we are not experienced with such frameworks we decided that it was better to not use them 
 * We agreed on using HTML, CSS, Bootstrap, JavaScript for the front-end and PHP for the back-end because we are positive that with PHP we will be able to provide a better product
      
 
-## Week 2 
+# Week 2 
 * I furthered my research regarding the topic that I proposed during the first week
 * We decided on the topic which is an online gas station system
 * I opened my GitHub account and watched tutorials on how to use it for a better performance
 
-## Week 1 
+# Week 1 
 * During the first week we decided to brainstorm different ideas related to software engineering, which would help in solving existing problems in different businesses in Albania. 
 * After some research I gave my idea which was gas station management system
 * We created a WhatsApp group chat dedicated to the project which will serve as our meeting place during the current situation
