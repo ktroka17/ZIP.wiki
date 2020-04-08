@@ -1,9 +1,9 @@
-# Week 3:
+# Week 3
 This week as usual i reported the meeting we had with all the other team members. This week my job was to find other online systems that may be similar with the one we want to build. As they have a specific time that are operating online it will be a great help for us in order to set up our system in the best way possible. I took notes on the things we can take from them as improving features but most importantly i noticed and analyzed some things that were not going well. By analyzing their weakness spots we can build a competitive system for our client.
 
-# Week 2:
+# Week 2
 I opened my account in git and i helped others to open their accounts too and use personal wikis. I made a research for the ideas i gave, and together we decided for the gas station.
 
-# Week 1: 
+# Week 1
 I proposed my ideas for the project for example: hospital,gas station,car manufacturer,fashion company,restaurant etc. We decided to communicate online and we set our roles. My role is to be a reporter and a repo master.
 
