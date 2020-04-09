@@ -1,3 +1,6 @@
+### WEEK 3
+Th previous week we decided that we would look for the thechnology that we will use and for the client. After checking the pros and cons of every technology we have study i suggested Php. After all the discussion we chose PHP, because we are more familiar with it and we have learn it recently. For the Database I suggested MySQL, because it is free and it is mostly used for web applications.
+I researched about the possible users of our online software and proposed to the team, such as fuel attendant, cashier, manager, owner etc.
 
 ### Week 2
 I opened my github account. Searched information about the business ideas that I shared with my team. We chose the Online Gas Station System. We discussed about the technology that we will use and gave some suggestions like php. 
