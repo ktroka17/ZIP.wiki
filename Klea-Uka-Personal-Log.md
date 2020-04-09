@@ -1,5 +1,8 @@
 
-
+# Week 3
+* In this week after brainstorming various technologies we decided to use PHP for the backend. 
+* We made a further research regarding the users that the system will have and all the workers that will be in touch with our software.
+* I also started to look at the economic side of the business we chose, the average profit that a gas station may have and fuel costs in our country.
 
 # Week 2
 * In second week, we agreed to commit to an online gas station system that will keep track of all economic activities that happen within this type of business. 
