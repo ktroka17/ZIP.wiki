@@ -3,7 +3,7 @@
 * I worked on Constraints and Dependencies section of the document 
 * Also our other task was to complete step 5 by designing sketches
 * After deciding on our entities I made my sketch on how I perceive the system to look like and function 
-* Each member drew sketches of the system individually
+* Each member, individually, drew sketches of the system 
 * After evaluating each piece we will decide on the final design
 
 
