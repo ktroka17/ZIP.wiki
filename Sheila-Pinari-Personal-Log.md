@@ -1,3 +1,12 @@
+# Week 4
+* This week we started working on **Software Requirement Specification** and we divided our work for the first part of the document
+* I worked on Constraints and Dependencies section of the document 
+* Also our other task was to complete step 5 by designing sketches
+* After deciding on our entities I made my sketch on how I perceive the system to look like and function 
+* Each member drew sketches of the system individually
+* After evaluating each piece we will decide on the final design
+
+
 # Week 3
 * During this week I looked upon technologies to be used for the development of the project and their pros and cons
 * For the back-end I came upon different frameworks such as Symfony, Laravel and CakePHP but, because we are not experienced with such frameworks we decided that it was better to not use them 
