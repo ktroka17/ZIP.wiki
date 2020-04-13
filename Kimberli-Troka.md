@@ -1,3 +1,10 @@
+# Week 4
+
+This week my team and I determined all the users of the system, their functionalities and their online relationship with each other in the system. We decided to have 4 main users: the administrator/owner, the manager, the economist and the employees. I had another meeting with the owner of the business which helped me understand how they were functioning at the moment, how they collect and record the data. 
+Also I assigned each member to do a sketch of how they want our system to look like and to operate, my main focus while doing my sketch were the employees as I wanted to make a practical sketch for them including nothing else but only the main concerns and data needed for these type of users. As we were presented with the Requirements Specification Template, I worked on “Product/Service Description”, “Product Context” and “Assumptions”.
+
+
+
 # Week 3
 
 This week our main focus was to finalize the technologies to be used for our project. I suggested to use the ones we had already used in previous projects such as: HTML, CSS or PHP for the backend. I proposed an existing business which could be a great reference for us. Our decision made in group was to choose a business with some branches in Tirana but not only. My main task this week was to communicate with the business chosen and to get a summary of all the employees and their main operations. In this way I better understood each employee's job in the business, their main tasks and how I could involve each of them in our system by giving and providing there the main features every job requires to make it easier not only for employees but for the managers, economist and the employer himself as well.
