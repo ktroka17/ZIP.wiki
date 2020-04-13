@@ -1,5 +1,8 @@
 # Welcome to ZIP Group wiki!
 
+## Week 4 __10 April 2020
+This week, we determined the users of our system which will consist in these four main types: the administrator/owner, the manager, the economist and the users.  
+
 ## Week 3 __03 April 2020
 This week, every team member collected general information about the functionality and operations that a gas station includes. This helped us to better understand this kind of industry and to discuss with each other all the data found in order to see the similarities these businesses in our country have, but most importantly to underline their biggest obstacles. Most gas stations, as the existing one we want to analyze and take as our client, have many branches in different parts of the city or even in different cities of our country. So their main challenge remains a good system that includes all the workers of the branch but also a system that is a great help for the headquarters. That’s why this week after the information collected, we have a clearer understanding of the users that should be in our system, those which have a critical role and the others which will be simple users of the system.
 We also decided to use HTML, CSS, Bootstrap, JavaScript for the front-end and PHP for the back-end because we are more familiar with it and this will help us produce a better output. Regarding to database we will use MySQL / XAMPP.
