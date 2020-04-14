@@ -1,3 +1,8 @@
+# Week 4
+* This week we decided upon all users and employees that our system will contain of.
+* We also discussed about the function of each user that will be included in the system.
+* I drew sketches of the software.
+* Each team member presented their own sketches to the team leader.
 
 # Week 3
 * In this week after brainstorming various technologies we decided to use PHP for the backend. 
