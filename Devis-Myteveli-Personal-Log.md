@@ -1,3 +1,6 @@
+# Week 4
+This week we had to draw a sketch including all the users we decided to include in our system. I made my sketch and presented it to the other members. We all together will decide on the final sketch. We also started working on the Software Requirements Specifications. I worked with these contents: "Project Overview" and "Purpose and Scope of the Specification". At the end I reported the team meeting.
+
 # Week 3
 This week as usual i reported the meeting we had with all the other team members. This week my job was to find other online systems that may be similar with the one we want to build. As they have a specific time that are operating online it will be a great help for us in order to set up our system in the best way possible. I took notes on the things we can take from them as improving features but most importantly i noticed and analyzed some things that were not going well. By analyzing their weakness spots we can build a competitive system for our client.
 
