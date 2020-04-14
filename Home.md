@@ -1,7 +1,19 @@
 # Welcome to ZIP Group wiki!
 
 ## Week 4 __10 April 2020
-This week, we determined the users of our system which will consist in these four main types: the administrator/owner, the manager, the economist and the users.  
+This week, we determined the users of our system which will consist in these four main types: the administrator/owner, the manager, the economist and the users. We had another online meeting with the owner of the business chosen. He showed us how all the information they can gather including the information that is crucial for the business, is being collected these days. They use an accounting software bought online to record all the economic activity, for all the other data that the manager mostly works with, they use Excel.
+Each team member will draw a sketch of the system with all the users stated, by also defining the functionalities of each user and how we can incorporate all these in a practical way for every user. Our sketches will mainly be focused in the user related to our main task of the project, and other user sketches will be suggestions for our friends. In these way we can add or remove features to establish the most appropriate and convenient sketch for our client. 
+Since this week we were presented with the Requirements Specification Template, we discussed the first contents of the template within the group. Beside sketches each member has to complete a content from the Requirements Specification Template:
+
+* Devis will work with the “Project Overview” and “Purpose and Scope of the Specification”.
+* Kimberli will work with “Product/Service Description”, “Product Context” and “Assumptions”.
+* Klea and Ada will work on “User Characteristics”.
+* Sheila will work with “Constraints” and “Dependencies”.
+
+All together we will analyze the “Requirements” content as well.
+
+At the end we set the agenda for next week's meeting by clarifying the time and the topics to be discussed.
+
 
 ## Week 3 __03 April 2020
 This week, every team member collected general information about the functionality and operations that a gas station includes. This helped us to better understand this kind of industry and to discuss with each other all the data found in order to see the similarities these businesses in our country have, but most importantly to underline their biggest obstacles. Most gas stations, as the existing one we want to analyze and take as our client, have many branches in different parts of the city or even in different cities of our country. So their main challenge remains a good system that includes all the workers of the branch but also a system that is a great help for the headquarters. That’s why this week after the information collected, we have a clearer understanding of the users that should be in our system, those which have a critical role and the others which will be simple users of the system.
