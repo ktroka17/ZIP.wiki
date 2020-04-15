@@ -1,5 +1,8 @@
+### Week 4
+This week we discussed about the users of our program. After communicating  with the owner we were more aware of the employees and the users. The users of our System will be the: administrator(owner), the economist, the manager and the employees.This week I worked on users characteristics.Also I prepared sketches of how I visualize our project and later on after we evaluate all desing we will decide for the final design.
+
 ### WEEK 3
-Th previous week we decided that we would look for the thechnology that we will use and for the client. After checking the pros and cons of every technology we have study i suggested Php. After all the discussion we chose PHP, because we are more familiar with it and we have learn it recently. For the Database I suggested MySQL, because it is free and it is mostly used for web applications.
+The previous week we decided that we would look for the thechnology that we will use and for the client. After checking the pros and cons of every technology we have study i suggested Php. After all the discussion we chose PHP, because we are more familiar with it and we have learn it recently. For the Database I suggested MySQL, because it is free and it is mostly used for web applications.
 I researched about the possible users of our online software and proposed to the team, such as fuel attendant, cashier, manager, owner etc.
 
 ### Week 2
