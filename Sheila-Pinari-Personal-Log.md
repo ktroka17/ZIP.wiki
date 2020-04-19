@@ -1,3 +1,17 @@
+# Week 5
+* During this week we started working on the second part of **SRS** document 
+* My work for this part was as follows:
+* Security Requirements
+	1. Protection 
+	2. Authorization and Authentication
+* Organizational Requirements
+	1. Environmental Requirements
+	2. Operational Requirements
+        3. Development Requirements
+* Also everyone worked on the Functional Requirements section 
+* We are still analyzing the sketches in order to decide for the concluding design 
+
+
 # Week 4
 * This week we started working on **Software Requirement Specification** and we divided our work for the first part of the document
 * I worked on Constraints and Dependencies section of the document 
