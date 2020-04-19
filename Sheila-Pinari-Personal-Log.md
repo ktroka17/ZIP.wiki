@@ -2,12 +2,12 @@
 * During this week we started working on the second part of **SRS** document 
 * My work for this part was as follows:
 * Security Requirements
-	1. Protection 
-	2. Authorization and Authentication
+  * Protection  
+  * Authorization and Authentication
 * Organizational Requirements
-	1. Environmental Requirements
-	2. Operational Requirements
-        3. Development Requirements
+  * Environmental Requirements
+  * Operational Requirements
+  * Development Requirements
 * Also everyone worked on the Functional Requirements section 
 * We are still analyzing the sketches in order to decide for the concluding design 
 
