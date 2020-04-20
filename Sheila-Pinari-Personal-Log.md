@@ -9,7 +9,7 @@
   * Operational Requirements
   * Development Requirements
 * Also everyone worked on the Functional Requirements section 
-* We are still analyzing the sketches in order to decide for the concluding design 
+* We analyzed the sketches and decided for the concluding design 
 
 
 # Week 4
