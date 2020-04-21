@@ -1,5 +1,5 @@
 # Week 5
-* During this week we started working on the second part of **SRS** document 
+* During this week we finished the second part of **SRS** document 
 * My work for this part was as follows:
 * Security Requirements
   * Protection  
