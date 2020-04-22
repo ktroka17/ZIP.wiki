@@ -8,7 +8,6 @@
   * Environmental Requirements
   * Operational Requirements
   * Development Requirements
-* Also everyone worked on the Functional Requirements section 
 * We analyzed the sketches and decided for the concluding design 
 
 
