@@ -1,5 +1,23 @@
 # Welcome to ZIP Group wiki!
 
+## Week 5 __17 April 2020
+This week, our main task was to mainly finish the functional and nonfunctional requirements in the Requirements Specifications Document. We divided contents to be finished within each other:
+* Kimberli will work with Functional Requirements, External Requirements (Ethical Requirements and Legislative,
+Accounting Requirements, Security Requirements), Manageability and Maintainability. Also Kimberli will make the
+final sketches of the system.
+* Klea will work with Product Requirements (User interface Requirements, Usability, Efficiency, Performance Requirements, Space Requirements and Dependability)
+* Sheila will work Security Requirements (Protection, Authorization and Authentication) and Organizational Requirements 
+(Environmental Requirements, Operational Requirements, Development Requirements)
+* Ada will work with Portability, Regulatory Requirements and Domain Requirements
+* Devis will work with Kimberli for the Functional Requirements part
+
+We also talked over the sketches everyone made last week and together analyzed them, took features from each other, removed some others in order for the final sketches to be as friendly and easy usable as possible, but also to be well structured and include all functionalities required and necessary for each employee representing a user in our system.
+
+All together we will continue to analyze in detail every process of the project and complete the next contents in the Requirements Specifications Document.
+
+At the end we set the agenda for next week's meeting by clarifying the time, topics and tasks to be completed.
+
+
 ## Week 4 __10 April 2020
 This week, we determined the users of our system which will consist in these four main types: the administrator/owner, the manager, the economist and the users. We had another online meeting with the owner of the business chosen. He showed us how all the information they can gather including the information that is crucial for the business, is being collected these days. They use an accounting software bought online to record all the economic activity, for all the other data that the manager mostly works with, they use Excel.
 Each team member will draw a sketch of the system with all the users stated, by also defining the functionalities of each user and how we can incorporate all these in a practical way for every user. Our sketches will mainly be focused in the user related to our main task of the project, and other user sketches will be suggestions for our friends. In these way we can add or remove features to establish the most appropriate and convenient sketch for our client. 
