@@ -1,3 +1,9 @@
+### Week 5
+This week we had to work with the second part of Requirments Document.
+For this week I had to do Protability, Regulatory Requirements and Domain Requirements.
+As well we discussed and decided about our final sketch design of our System.
+
+
 ### Week 4
 This week we discussed about the users of our program. After communicating  with the owner we were more aware of the employees and the users. The users of our System will be the: administrator(owner), the economist, the manager and the employees.This week I worked on users characteristics.Also I prepared sketches of how I visualize our project and later on after we evaluate all desing we will decide for the final design.
 
