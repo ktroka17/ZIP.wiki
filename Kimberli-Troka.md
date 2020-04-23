@@ -1,3 +1,6 @@
+# Week 5
+Our main goal this week was to complete the contents assigned to finish from the Requirements Specifications Document. I divided work among my team by giving them contents they were most friendly with. My work consisted mostly on the Functional Requirements, together with Devis we completed some of the basic and necessary functional requirements of the system. From Non-Fuctional Requirements, I was responsible for Manageability and Maintainability (which includes Monitoring & Operations and Maintenance), External Requirements (Ethical and Legislative Requirements which includes Accounting & Security Requirements). After each member did their own sketch, I worked on the sketches received, on their features as well, and then together we decided about the final sketch and its functionalities in detail. At the end we divided our next week tasks.
+
 # Week 4
 
 This week my team and I determined all the users of the system, their functionalities and their online relationship with each other in the system. We decided to have 4 main users: the administrator/owner, the manager, the economist and the employees. I had another meeting with the owner of the business which helped me understand how they were functioning at the moment, how they collect and record the data. 
