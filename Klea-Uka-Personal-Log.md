@@ -1,6 +1,6 @@
 # Week 5
 * This week our team divided the duties of each team member and assigned tasks.
-* We worked on the functional requirements of the requirements document and tried to include every detail of the software.
+* We worked on the functional and non-functional requirements of the requirements document and tried to include every detail of the software.
 * I conducted the  product requirement part including: User interface requirements, usability, efficiency, performance requirements, space requirements and dependability.
 * We also went through some of the sketches, in order to finalize the graphs and sketches drawn until now.
 
