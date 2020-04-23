@@ -1,3 +1,6 @@
+# Week 5
+This week we worked on the second part of the requirements Specifications document.  My task was to work with Kimberli and define the functional requirements of our system, of the main users and their accounts on the system. After every team member made a sketch last week, we analyzed them all and decided for the final one with all the details and features to be included. Main goal for next week is to continue working on the RS document and complete the other contents. At the end i reported the meeting. 
+
 # Week 4
 This week we had to draw a sketch including all the users we decided to include in our system. I made my sketch and presented it to the other members. We all together will decide on the final sketch. We also started working on the Software Requirements Specifications. I worked with these contents: "Project Overview" and "Purpose and Scope of the Specification". At the end I reported the team meeting.
 
