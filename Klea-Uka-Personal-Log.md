@@ -1,3 +1,9 @@
+# Week 6
+* This week we edited some of the sketches and added new features to them.
+* We also finished user scenarios for each user of our software.
+* I added to new features to the sketches of the janitor, security and fuel delivery driver.
+* I also completed user scenarios for each of these users to include a view wage page, a start/ end shift page, a page to report extra hours of work, a page to view orders for the driver and a page to report deliveries.
+
 # Week 5
 * This week our team divided the duties of each team member and assigned tasks.
 * We worked on the functional and non-functional requirements of the requirements document and tried to include every detail of the software.
