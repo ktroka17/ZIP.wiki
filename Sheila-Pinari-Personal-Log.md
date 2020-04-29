@@ -1,3 +1,10 @@
+# Week 6
+* This week we decided to review again the final sketches and agreed on a more detailed design
+* I worked on the Economist and the Client
+* Also we worked on the user scenarios and started working on user cases
+* My part on user scenarios was the Economist and the Client
+* We modified some parts of the Software Requirements Specification
+
 # Week 5
 * During this week we finished the second part of **SRS** document 
 * My work for this part was as follows:
