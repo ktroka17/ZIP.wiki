@@ -1,3 +1,7 @@
+# Week 6
+Our work this week consisted mostly on user scenarios. I worked with login scenarios by including scenarios like: user information is true and is registered in the database then the system would show the message logged in successfully and direct the user to his page, if the user enters false information, system shows login failure message-try again which means the information doesn't correspond to the one stored in the database, and if users forget their password they can put a new password through their phone number. We also worked on the functional requirements by adding new features based on the final sketches and scenarios. I also reported the team meeting.
+
+
 # Week 5
 This week we worked on the second part of the requirements Specifications document.  My task was to work with Kimberli and define the functional requirements of our system, of the main users and their accounts on the system. After every team member made a sketch last week, we analyzed them all and decided for the final one with all the details and features to be included. Main goal for next week is to continue working on the RS document and complete the other contents. At the end i reported the meeting. 
 
