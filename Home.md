@@ -7,7 +7,7 @@ For this week we had to complete the User Scenarios and start working with Use C
 * Ada will work with the user scenarios of the fuel attendant of the business and the cashier’s. 
 * Devis will work the Login and Logout User scenarios of each user intended to be included in the system.
 
-While working on User Scenarios, we decided to add, drop and edit some features from our sketches in some user's accounts in order to make their accounts more friendly and functional. All together we will continue working on Use Cases by providing diagrams as well. We also will continue working on Functional Requirements in order to fully include every detail of each user account on the document. 
+While working on User Scenarios, we decided to add, drop and edit some features from our sketches in some user's accounts in order to make their accounts more friendly and functional. All together we will continue working on Use Cases by providing diagrams as well. We will also continue working on Functional Requirements in order to fully include every detail of each user account on the document. 
 
 At the end we set the agenda for next week's meeting by clarifying the time and the topics to be discussed.
 
