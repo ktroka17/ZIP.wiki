@@ -1,3 +1,10 @@
+# Week 6
+This week we worked on User Scenarios and Use Cases. My work consisted on listing all the User Scenarios for the administrator and the manager of the business. By analyzing also the sketches made before I worked on details over these two users. I had to make some changes in our sketches as along the way I decided to edit some of the features of the administrator and the manager that we had determined before for the system. Since every team member was working with the User Scenarios of a particular user, at the end of the work I had to add some new fields in the Functional Requirements Content of the Template for all the new operations we decided to add or change in the user's accounts. For next week, my team and I will further work on the Diagrams of the Use Cases and the other contents of the Template. 
+
+
+
+
+
 # Week 5
 Our main goal this week was to complete the contents assigned to finish from the Requirements Specifications Document. I divided work among my team by giving them contents they were most friendly with. My work consisted mostly on the Functional Requirements, together with Devis we completed some of the basic and necessary functional requirements of the system. From Non-Fuctional Requirements, I was responsible for Manageability and Maintainability (which includes Monitoring & Operations and Maintenance), External Requirements (Ethical and Legislative Requirements which includes Accounting & Security Requirements). After each member did their own sketch, I worked on the sketches received, on their features as well, and then together we decided about the final sketch and its functionalities in detail. At the end we divided our next week tasks.
 
