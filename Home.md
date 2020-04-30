@@ -1,4 +1,20 @@
 # Welcome to ZIP Group wiki!
+## Week 6 __24 April 2020
+For this week we had to complete the User Scenarios and start working with Use Cases. Based on the sketches made we started working on these contents of the Requirements Specification Template by dividing work within the team as follows:
+* Kimberli will work with Administrator and Manager’s User Scenarios. She will also make some changes in the functional requirements as we decided to add the clients of the business as users of the system alongside the employees and the other staff.
+* Klea will work with the user scenarios of the Fuel Delivery driver, Janitor and Security. 
+* Sheila will work with the user scenarios of Economist and Client.
+* Ada will work with the user scenarios of the fuel attendant of the business and the cashier’s. 
+* Devis will work the Login and Logout User scenarios of each user intended to be included in the system.
+
+While working on User Scenarios, we decided to add, drop and edit some features from our sketches in some user's accounts in order to make their accounts more friendly and functional. All together we will continue working on Use Cases by providing diagrams as well. We also will continue working on Functional Requirements in order to fully include every detail of each user account on the document. 
+
+At the end we set the agenda for next week's meeting by clarifying the time and the topics to be discussed.
+
+
+
+
+
 
 ## Week 5 __17 April 2020
 This week, our main task was to mainly finish the functional and nonfunctional requirements in the Requirements Specifications Document. We divided contents to be finished within each other:
