@@ -1,3 +1,6 @@
+### Week 6
+This week we has to work with User Cases and User scenarios, also we had to finalize our sketches. I worked with fuel attendant and cashier as user.After I did the final sketches for this two users, I listed all the possible scenarios that could happen to both of the users while accessing and using their account.
+
 ### Week 5
 This week we had to work with the second part of Requirments Document.
 For this week I had to do Protability, Regulatory Requirements and Domain Requirements.
