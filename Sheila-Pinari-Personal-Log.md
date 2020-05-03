@@ -4,7 +4,7 @@
 * I worked again with Economist and Client part
 * We also worked with use cases diagrams
 * My part was Economist and Client
-* We also uploaded the diagrams in a png and xml format besides putting them on the Software Requirement Specification Document
+* We uploaded the diagrams in a png and xml format, besides putting them on the Software Requirement Specification Document
 
 
 # Week 6
