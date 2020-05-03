@@ -1,9 +1,19 @@
+# Week 7
+* During this week we remade the user scenarios that we have upload the previous week
+* We modified them based on the changes that the professor suggested
+* I worked again with Economist and Client part
+* We also worked with use cases diagrams
+* My part was Economist and Client
+* We also uploaded the diagrams in a png and xml format besides putting them on the Software Requirement Specification Document
+
+
 # Week 6
 * This week we decided to review again the final sketches and agreed on a more detailed design
 * I worked on the Economist and the Client
 * Also we worked on the user scenarios and started working on user cases
 * My part on user scenarios was the Economist and the Client
 * We modified some parts of the Software Requirements Specification
+
 
 # Week 5
 * During this week we finished the second part of **SRS** document 
