@@ -1,3 +1,10 @@
+# Week 7 
+This week we continued working on the Software Design of the Document: User Scenarios and Use Cases. I had to add some new and edit some of the Scenarios made last week for my users: admin and manager. I also worked on Use Cases for these two users by including all operations performed by their accounts. Apart from User Scenarios and Use Cases, the whole team worked on diagrams. I worked on draw.io to finish diagrams in png and xml formats for the admin and the manager. Then I uploaded them and the other users' diagrams in the Requirements Specification Document. 
+
+
+
+
+
 # Week 6
 This week we worked on User Scenarios and Use Cases. My work consisted on listing all the User Scenarios for the administrator and the manager of the business. By analyzing also the sketches made before I worked on details over these two users. I had to make some changes in our sketches as along the way I decided to edit some of the features of the administrator and the manager that we had determined before for the system. Since every team member was working with the User Scenarios of a particular user, at the end of the work I had to add some new fields in the Functional Requirements Content of the Template for all the new operations we decided to add or change in the user's accounts. For next week, my team and I will further work on the Diagrams of the Use Cases and the other contents of the Template. 
 
