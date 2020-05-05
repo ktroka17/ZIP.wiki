@@ -2,7 +2,7 @@
 * During this week we remade the user scenarios that we have upload the previous week
 * We modified them based on the changes that the professor suggested
 * I worked again with Economist and Client part
-* We also worked with use cases diagrams
+* We also worked with use cases and use cases diagrams
 * My part was Economist and Client
 * We uploaded the diagrams in a png and xml format, besides putting them on the Software Requirement Specification Document
 
