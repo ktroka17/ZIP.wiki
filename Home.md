@@ -1,4 +1,17 @@
 # Welcome to ZIP Group wiki!
+## Week 7 __01 May 2020
+This week we further worked on the Software Design part of the Requirements Specification Document. We edited some of the scenarios made last week for different users of the system and added some more in order to cover the whole operations performed by each user’s account. Also every team member worked on Use Cases and Diagrams of each user in both formats: png and xml. Diagrams are included in the Document but also saved apart in a separate folder. 
+Each team member's work consisted on these tasks:
+* Kimberli will work on Use Cases and Diagrams of Admin and Manager. 
+* Sheila will work with the Use Cases and Diagrams of Economist and Client. 
+* Ada will work with the Use Cases and Diagrams of Cashier and Fuel attendant.
+* Klea will work with the Use Cases and Diagrams of Janitor, Security and Driver.
+* Devis will work with the Use cases and Diagrams of general operations performed mostly by all users such as: login, logout, or wage, shift etc. 
+ 
+We will continue working on the Requirements Specifications Document and carry on with the other contents. 
+At the end we set the agenda for next week's meeting by clarifying the time and the topics to be discussed.
+
+
 ## Week 6 __24 April 2020
 For this week we had to complete the User Scenarios and start working with Use Cases. Based on the sketches made we started working on these contents of the Requirements Specification Template by dividing work within the team as follows:
 * Kimberli will work with Administrator and Manager’s User Scenarios. She will also make some changes in the functional requirements as we decided to add the clients of the business as users of the system alongside the employees and the other staff.
