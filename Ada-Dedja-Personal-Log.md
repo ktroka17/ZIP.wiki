@@ -1,6 +1,6 @@
 ### Week 7
 This week we had to edit the User Scenarios as the professor suggested. I worked with the Fuel Attendant and the Cashier again. I modified their scenarios as the professor advised to.
-Also this week we had to work with the diagrams. We decided to use draw.io as a tool. As I am more familiar with the fuel attendant and cashier I created their diagrams. 
+Also this week we had to work with the diagrams. We decided to use draw.io as a tool. As I am more familiar with the fuel attendant and cashier I created their diagrams. And saved them as a xml and png file.
 
 
 ### Week 6
