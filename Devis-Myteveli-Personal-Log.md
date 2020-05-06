@@ -1,3 +1,6 @@
+# Week 7
+During this week we continued working on the software design of the requirements specification template. As a start i edited the scenarios i did last week by including some more details. While this week i finished the Use Cases and Diagrams in xml and png formats for mostly the general operations of the users of the system such as: login, logout, change and reset password, wage, shift, extra hours etc. I also reported the team meeting.
+
 # Week 6
 Our work this week consisted mostly on user scenarios. I worked with login scenarios by including scenarios like: user information is true and is registered in the database then the system would show the message logged in successfully and direct the user to his page, if the user enters false information, system shows login failure message-try again which means the information doesn't correspond to the one stored in the database, and if users forget their password they can put a new password through their phone number. We also worked on the functional requirements by adding new features based on the final sketches and scenarios. I also reported the team meeting.
 
