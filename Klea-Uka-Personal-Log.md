@@ -1,3 +1,10 @@
+# Week 7
+* This week we updated our user scenarios for our respective users.
+* We also worked on use cases.
+* My part was to do use cases and use case diagrams for the janitor, security and fuel delivery driver.
+* We created use case diagrams for each user.
+* We saved and uploaded our use case diagrams as png and xml files.
+
 # Week 6
 * This week we edited some of the sketches and added new features to them.
 * We also finished user scenarios for each user of our software.
