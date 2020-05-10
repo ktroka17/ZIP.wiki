@@ -1,9 +1,9 @@
 # Week 8 (08.04.2020)
-* During this week we checked again the use cases diagrams and made some small changes based on the suggestion of the professor 
+* During this week we checked again the use cases diagrams and made some small changes based on the professor's suggestion 
 * We divided the work for the next part of diagrams among the members
-* I worked with Component and Deployment UML Diagrams 
+* I worked with the Component and Deployment UML Diagrams 
 * I searched different sources regarding the modeling of these types of diagrams and their corresponding characteristics
-* I also made the Economist and Client part of Collaboration Diagram
+* I also made the Economist and Client part of the Collaboration Diagram
 
 # Week 7 (01.04.2020)
 * During this week we remade the user scenarios that we have upload the previous week
