@@ -1,4 +1,17 @@
 # Welcome to ZIP Group wiki!
+## Week 8 __08 May 2020
+This week we fully finished the Use Cases, User Scenarios and the Use Case’s Diagrams for each user as well as the general diagram in both formats: png and xml. Furthermore, we talked and discussed about the other type of diagrams to be included in the Requirements Specification Document. 
+After researching all types of Diagrams, we decided it would be more effective if each one of us worked with only one type.
+we divided the work as below:
+* Kimberli will work on ER Diagrams.
+* Sheila will work with Component and Deployment Diagrams.
+* Ada will work with Data Flow Diagrams.
+* Klea will work with Activity Diagrams.
+* Devis will work with Collaboration Diagrams. Each team member will review the work done on Collaboration Diagrams based on the users they had to work with in the previous tasks.
+
+Each member will report their individual work on their personal wiki. At the end we clarified what we will discuss in the next meeting, as well as decided the time and online place.
+
+
 ## Week 7 __01 May 2020
 This week we further worked on the Software Design part of the Requirements Specification Document. We edited some of the scenarios made last week for different users of the system and added some more in order to cover the whole operations performed by each user’s account. Also every team member worked on Use Cases and Diagrams of each user in both formats: png and xml. Diagrams are included in the Document but also saved apart in a separate folder. 
 Each team member's work consisted on these tasks:
