@@ -3,7 +3,7 @@
 * We divided the work for the next part of diagrams among the members
 * I worked with the Component and Deployment UML Diagrams 
 * I searched different sources regarding the modeling of these types of diagrams and their corresponding characteristics
-* I also made the Economist and Client part of the Collaboration Diagram
+* I also started working with Sequence Diagrams
 
 # Week 7 (01.05.2020)
 * During this week we remade the user scenarios that we have upload the previous week
