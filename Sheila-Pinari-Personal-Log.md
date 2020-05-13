@@ -2,8 +2,9 @@
 * During this week we checked again the use cases diagrams and made some small changes based on the professor's suggestion 
 * We divided the work for the next part of diagrams among the members
 * I worked with the Component and Deployment UML Diagrams 
-* I searched different sources regarding the modeling of these types of diagrams and their corresponding characteristics
-* I also started working with Sequence Diagrams
+* I searched different sources regarding the modeling of these types of diagrams and their corresponding characteristics 
+* I also viewed other models of UML diagrams in order to work on them in the upcoming week
+
 
 # Week 7 (01.05.2020)
 * During this week we remade the user scenarios that we have upload the previous week
