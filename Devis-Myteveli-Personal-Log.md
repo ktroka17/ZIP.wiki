@@ -1,3 +1,6 @@
+# Week 8 (08.05.2020)
+Our group this week finished with the use cases and use scenarios. We also reviewed the use  cases diagrams. My task for this week was to start the collaboration diagrams. I did some research on the structure and format of these type of diagrams and then started making them for our online business system. I will continue working on them according also to this week's suggestions from the professor. At the end I reported the team meating.
+
 # Week 7 (01.05.2020)
 During this week we continued working on the software design of the requirements specification template. As a start i edited the scenarios i did last week by including some more details. While this week i finished the Use Cases and Diagrams in xml and png formats for mostly the general operations of the users of the system such as: login, logout, change and reset password, wage, shift, extra hours etc. I also reported the team meeting.
 
