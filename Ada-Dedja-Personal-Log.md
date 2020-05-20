@@ -1,7 +1,11 @@
+### Week 9 (15/05/2020)
+This week we continued working with our previous work as professor instructed us how to improve our diagrams. So I edit my DFD diagram as I was instructed and searched for examples that could fit the requirements. After the changes I saved them as png and xml file. 
+
 ### Week 8  (**08/05/2020**)
 This week we had to edit User Cases as the professor suggested. I edit my users fuel attendant and cashier. Also this week we had to work with diagrams I was assigned to work with Data Flow diagram. For each I create 3 files for the 3 levels of DFD. I made some researches related to DFD and I mixed the samples that  I found and also made a final touch after the 
 recommendations of the professor on the last lecture. I used draw.io for the diagrams, again.
 As well this week we had to work on Collaboration Diagram, where I made the diagram of the Fuel Attendant and Cashier. For this diagrams I was based on the slides and materials that the professor has provided.
+
 ### Week 7(**01/05/2020**)
 This week we had to edit the User Scenarios as the professor suggested. I worked with the Fuel Attendant and the Cashier again. I modified their scenarios as the professor advised to.
 Also this week we had to work with the diagrams. We decided to use draw.io as a tool. As I am more familiar with the fuel attendant and cashier I created their diagrams. And saved them as a xml and png file.
