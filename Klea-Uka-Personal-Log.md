@@ -1,3 +1,9 @@
+# Week 9 (15.05.2020)
+* This week I had to review my previous diagrams and continue editing them, as the professor instructed us to
+* I worked on finalizing activity diagrams and worked on state diagrams as well
+* I finished the diagrams after revising information regarding their structure and consulting with the other team members
+* In the end I uploaded the diagrams in png and xml format
+
 # Week 8 (08.05.2020)
 * This week our team finished working on user scenarios and use cases
 * The team leader decided that each member will have to work on a specific diagram
