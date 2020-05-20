@@ -1,3 +1,6 @@
+# Week 9 (15.05.2020)
+This week I reviewed some parts on the ER Diagrams I worked last week. After correcting them, I started working on the other parts to fully complete the ER Diagrams. Then after directing this week's meeting, I divided the new tasks among the team members. This week we will work on the other types of diagrams, where I will work on Collaboration Diagrams together with Devis.  
+
 # Week 8 (08.05.2020)
 This week I edited some parts of the Use Cases and Diagrams that we had worked on last week. After finalizing Use Scenarios, Use cases and Use Cases' Diagrams, I started working on the other types of Diagrams. Since everybody had to work on a particular type of diagrams, mine were ER Diagrams. Firstly, I checked over the format and structure of these type of Diagrams, then started working based on the users and operations available in our online system. I also worked on the Collaboration Diagrams, focusing more on the users I had previously worked with: admin and manager. At the end I did an adjustment of the whole team's diagrams.
 
