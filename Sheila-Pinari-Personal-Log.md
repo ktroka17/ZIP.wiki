@@ -1,3 +1,10 @@
+# Week 9 (15.05.2020)
+* This week I worked with Sequence Diagrams 
+* I searched different sources about this type of diagram in order to create a better idea regarding its modeling
+* I finished all the Sequence Diagrams and uploaded them in a png and xml file format
+* I also viewed again the modeling of Component Diagram in order to make the correct design for the next week
+
+
 # Week 8 (08.05.2020)
 * During this week we checked again the use cases diagrams and made some small changes based on the professor's suggestion 
 * We divided the work for the next part of diagrams among the members
