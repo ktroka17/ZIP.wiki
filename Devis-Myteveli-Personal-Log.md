@@ -1,3 +1,6 @@
+# Week 9 (15.05.2020)
+This week I continued working on Collaboration Diagrams. I reviewed some work done by the others to have a better understanding of the diagrams. I worked on both formats: on xml and png. I worked together with Kimberli in order to fully complete the first draft of these diagrams this week. Then I also reported the team meeting.
+
 # Week 8 (08.05.2020)
 Our group this week finished with the use cases and use scenarios. We also reviewed the use  cases diagrams. My task for this week was to start the collaboration diagrams. I did some research on the structure and format of these type of diagrams and then started making them for our online business system. I will continue working on them according also to this week's suggestions from the professor. At the end I reported the team meating.
 
