@@ -1,3 +1,6 @@
+# Week 10 (22.05.2020)
+This week was a revision week for the whole group. So after the meeting was held, I continued working on ER Diagrams and Collaboration Diagrams. In order to result in a final version of both types of diagrams, I made further edits and updates on both formats: png and xml. Furthermore, I updated some parts and contents of the Requirements Specification Document in order to have a final version of the document which will be uploaded on May 31. 
+
 # Week 9 (15.05.2020)
 This week I reviewed some parts on the ER Diagrams I worked last week. After correcting them, I started working on the other parts to fully complete the ER Diagrams. Then after directing this week's meeting, I divided the new tasks among the team members. This week we will work on the other types of diagrams, where I will work on Collaboration Diagrams together with Devis.  
 
