@@ -1,3 +1,6 @@
+# Week 10 (22.05.2020)
+This week we did not have any new tasks. The whole group had to review all work done until now as it has to be uploaded till May 31. I did the same with all the work I have done and all use cases and diagrams I have worked until now. At  the end I reported the team meeting.
+
 # Week 9 (15.05.2020)
 This week I continued working on Collaboration Diagrams. I reviewed some work done by the others to have a better understanding of the diagrams. I worked on both formats: on xml and png. I worked together with Kimberli in order to fully complete the first draft of these diagrams this week. Then I also reported the team meeting.
 
