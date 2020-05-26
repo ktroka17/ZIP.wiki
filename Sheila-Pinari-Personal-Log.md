@@ -1,3 +1,8 @@
+# Week 10 (22.05.2020)
+* This week we revised the work done until now, as the Software Requirement Specification document will be graded as a midterm 
+* I continued working again with Sequence Diagrams and made small changes needed
+* I also finished my Personal Submission document that evaluates my job and my team members' job
+
 # Week 9 (15.05.2020)
 * This week I worked with Sequence Diagrams 
 * I searched different sources about this type of diagram in order to create a better idea regarding its modeling
