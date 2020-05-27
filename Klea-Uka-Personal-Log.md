@@ -1,3 +1,9 @@
+# Week 10 (22.05.2020)
+* This week our group decided to revise everything that has been done up to this point
+* I went through my diagrams and adjusted accordingly to the professor's instructions
+* I fixed some of my state and activity diagrams and also added some more files
+* Finally I started working on my personal submission to be uploaded at the end of this week
+
 # Week 9 (15.05.2020)
 * This week I had to review my previous diagrams and continue editing them, as the professor instructed us to
 * I worked on finalizing activity diagrams and worked on state diagrams as well
