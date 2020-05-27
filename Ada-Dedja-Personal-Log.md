@@ -1,3 +1,6 @@
+### Week 10 (22/05/2020)
+This week we reviewed all the work we have done on the past weeks. I made the last changes on the Data Flow Diagram as the professor suggested. I start working with the personal submission document as it is part of the midterm evaluation.
+
 ### Week 9 (15/05/2020)
 This week we continued working with our previous work as professor instructed us how to improve our diagrams. So I edit my DFD diagram as I was instructed and searched for examples that could fit the requirements. After the changes I saved them as png and xml file. 
 
