@@ -1,3 +1,6 @@
+# Week 11 (29.05.2020)
+This week I divided new tasks for my group which consist in completing the other types of diagrams left. We will start working with Class and Object Diagrams. I will search over Class Diagrams. Then together with Ada, we will start working with these type of diagrams.
+
 # Week 10 (22.05.2020)
 This week was a revision week for the whole group. So after the meeting was held, I continued working on ER Diagrams and Collaboration Diagrams. In order to result in a final version of both types of diagrams, I made further edits and updates on both formats: png and xml. Furthermore, I updated some parts and contents of the Requirements Specification Document in order to have a final version of the document which will be uploaded on May 31. 
 
