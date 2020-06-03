@@ -1,6 +1,6 @@
 # Week 10 (29.05.2020)
 * This week I continued working and reviewing Component and Deployment diagrams
-* I searching different sources related to their modeling
+* I continued searching different sources related to their modeling
 
 # Week 10 (22.05.2020)
 * This week we revised the work done until now, as the Software Requirement Specification document will be graded as a midterm 
