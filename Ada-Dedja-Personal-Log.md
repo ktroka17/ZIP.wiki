@@ -1,3 +1,6 @@
+### Week 11 (29/05/2020)
+After we finished the midterm project which was due 31/05 we started our work with the left diagrams. Kimberli assigned the work for each team member for the upcoming week and I was assigned with class diagram, which I will do with Kimberli.
+
 ### Week 10 (22/05/2020)
 This week we reviewed all the work we have done on the past weeks. I made the last changes on the Data Flow Diagram as the professor suggested. I start working with the personal submission document as it is part of the midterm evaluation.
 
