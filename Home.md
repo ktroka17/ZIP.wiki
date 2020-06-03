@@ -1,12 +1,13 @@
 # Welcome to ZIP Group wiki!
 ## Week 11 __29 May 2020
 Last week we had a lot of work to do since we had to prepare all the diagrams and the Requirements Specifications Document until the midterm deadline. So this week, we discussed about the diagrams left to be completed.
+
 Tasks were divided as below:
-Kimberli will search about Class Diagrams and start working with these diagrams.
-Ada will work with Kimberli on Class Diagrams.
-Sheila will continue working on Component and Deployment Diagrams, and review her previous work. 
-Klea will search about Object Diagrams and start working with these diagrams.
-Devis will work with Klea on Object Diagrams.
+* Kimberli will search about Class Diagrams and start working with these diagrams.
+* Ada will work with Kimberli on Class Diagrams.
+* Sheila will continue working on Component and Deployment Diagrams, and review her previous work. 
+* Klea will search about Object Diagrams and start working with these diagrams.
+* Devis will work with Klea on Object Diagrams.
 
 Each member will report their individual work on their personal wiki. 
 
