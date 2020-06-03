@@ -1,3 +1,6 @@
+# Week 11 (29.05.2020)
+This week the whole group started working with the diagrams left. After work was divided my task was to work with Object Diagrams. I will do some research firstly to fully understand the diagrams and then I will start working with Klea in order to complete the diagrams.
+
 # Week 10 (22.05.2020)
 This week we did not have any new tasks. The whole group had to review all work done until now as it has to be uploaded till May 31. I did the same with all the work I have done and all use cases and diagrams I have worked until now. At  the end I reported the team meeting.
 
