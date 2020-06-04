@@ -1,3 +1,8 @@
+# Week 11 (29.05.2020)
+* This week we had to submit our Finalized requirements specification document as a midterm assignment
+* We also turned in most of the diagrams 
+* I started working on object diagrams, one of the diagrams left to be completed 
+
 # Week 10 (22.05.2020)
 * This week our group decided to revise everything that has been done up to this point
 * I went through my diagrams and adjusted accordingly to the professor's instructions
