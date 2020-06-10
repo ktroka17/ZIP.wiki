@@ -1,3 +1,5 @@
+### Week 12 (05/06/2020)
+This week I worked with Kimberli on Class Diagram. Also, started working with the PHP code.
 ### Week 11 (29/05/2020)
 After we finished the midterm project which was due 31/05 we started our work with the left diagrams. Kimberli assigned the work for each team member for the upcoming week and I was assigned with class diagram, which I will do with Kimberli.
 
