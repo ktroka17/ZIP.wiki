@@ -1,9 +1,9 @@
-# Week 10 (05.06.2020)
+# Week 12 (05.06.2020)
 * Continuing working on component diagram
 * Started working on the implementation of the project
 
 
-# Week 10 (29.05.2020)
+# Week 11 (29.05.2020)
 * This week I continued working and reviewing Component and Deployment diagrams
 * I continued searching different sources related to their modeling
 
