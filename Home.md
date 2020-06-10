@@ -2,7 +2,6 @@
 ## Week 12 __05 June 2020
 This week we had to continue working on last week's tasks. Every team member worked with each other based on the work division. We also talked about the implementation part of the project. 
 
-Tasks Assigned:
 This week’s tasks were divided as following: 
 * Kimberli will work with Class Diagrams and finish these diagrams.
 * Ada will work with Kimberli on finishing Class Diagrams.
