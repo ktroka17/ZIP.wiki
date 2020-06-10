@@ -1,4 +1,20 @@
 # Welcome to ZIP Group wiki!
+## Week 12 __05 June 2020
+This week we had to continue working on last week's tasks. Every team member worked with each other based on the work division. We also talked about the implementation part of the project. 
+
+Tasks Assigned:
+This week’s tasks were divided as following: 
+* Kimberli will work with Class Diagrams and finish these diagrams.
+* Ada will work with Kimberli on finishing Class Diagrams.
+* Sheila will finish Component and Deployment Diagrams. 
+* Klea will work with Object Diagrams and finish these diagrams.
+* Devis will work with Klea on finishing Object Diagrams.
+
+All together we will start working on the PHP code of the project. 
+
+Each member will report their individual work on their personal wiki. 
+
+
 ## Week 11 __29 May 2020
 Last week we had a lot of work to do since we had to prepare all the diagrams and the Requirements Specifications Document until the midterm deadline. So this week, we discussed about the diagrams left to be completed.
 
