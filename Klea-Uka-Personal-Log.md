@@ -1,3 +1,7 @@
+# Week 12 (05.06.2020)
+* This week I started working on Object diagrams
+* Our team started working on the PHP code of the project
+
 # Week 11 (29.05.2020)
 * This week we had to submit our Finalized requirements specification document as a midterm assignment
 * We also turned in most of the diagrams 
