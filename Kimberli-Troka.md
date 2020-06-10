@@ -1,3 +1,6 @@
+# Week 12 (05.06.2020)
+This week I continued working on Class Diagrams. Together with Ada we worked on the previous draft, made some editing, added some new details and working on finishing so then to finalize this type of diagram. One of the tasks discussed with my team in this week's meeting was the start of PHP code. Everybody will start thinking and then working on the code in order to implement the whole idea of the project.
+
 # Week 11 (29.05.2020)
 This week I divided new tasks for my group which consist in completing the other types of diagrams left. We will start working with Class and Object Diagrams. I will search over Class Diagrams. Then together with Ada, we will start working with these type of diagrams.
 
