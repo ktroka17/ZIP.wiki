@@ -1,3 +1,7 @@
+# Week 12 (05.06.2020)
+This week I continued my work on Object Diagrams in order to complete the final draft of this diagram. Also this week, our team started working on the implementation of the project.
+
+
 # Week 11 (29.05.2020)
 This week the whole group started working with the diagrams left. After work was divided my task was to work with Object Diagrams. I will do some research firstly to fully understand the diagrams and then I will start working with Klea in order to complete the diagrams.
 
